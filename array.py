@@ -3,11 +3,11 @@ class Solution:
     def productExceptSelf(self, nums):
         out = []
         run = 1
-        for v in nums:              # product of everything on the left
+        for v in nums:              
             out.append(run)
             run *= v
         run = 1
-        for i in range(len(nums) - 1, -1, -1):   # times everything on the right
+        for i in range(len(nums) - 1, -1, -1):   
             out[i] *= run
             run *= nums[i]
         return out
